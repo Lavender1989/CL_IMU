@@ -1,0 +1,13 @@
+真实数据和虚拟数据分开存储
+
+- window480   最终存储的shape：n,3,480
+    ./Real 
+        文件夹下存放处理及划分好的real data的train/val/test.pt  window_size=480
+    ./Virtual
+        文件夹下存放处理好后的virtual data 这里train/val/test.pt存储相同的数据（由于val,test用不上）  window_size=480
+
+    ./Real-2
+        文件夹下的train和val每个类别只有两个样本，其他都是test window_size=480
+
+    ./Real-5
+        文件夹下的train和val每个类别只有5个样本，其他都是test window_size=480
